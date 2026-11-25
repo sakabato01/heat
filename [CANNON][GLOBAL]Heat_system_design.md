@@ -39,11 +39,12 @@ SCOPE: GLOBAL
 
 ## 共通操作
 
-斜方向輸入由水平朝向與垂直攻擊組合  
+斜方向輸入具備水平朝向與垂直方向語意  
 
 ### 移動
 
 * 搖桿/方向鍵
+* ←/→ 輸入為角色朝向畫面左/右方移動
 
 ### 跳躍
 
@@ -57,24 +58,26 @@ SCOPE: GLOBAL
 * ↑ + X/Y/R1: 與上方/空中互動相關
 * ↓ + X/Y/R1: 與下方/地面互動相關
 
-### 格檔/衝刺
-
-* N + B: 格檔
-* ←/→ + B: 朝向該方向衝刺
-* 格檔/閃避具有固定的StartUp, Active, Recovery
-
 ### 格檔/閃避
 
-* 格檔: 在判定窗口內格檔敵人攻擊
-* 格檔 Recovery 允許以下 cancel 
+* N + B: 格檔
+* ←/→ + B: 朝向該方向移動閃避
+* 格檔/閃避具有固定的StartUp, Active, Recovery
+
+* 格檔成功: 在判定窗口內格檔敵人攻擊
+* 格檔成功 Recovery 允許以下 cancel 
     * 格檔
     * 迴避
     * X/Y
-* 迴避: 在判定窗口內衝刺穿過敵人攻擊
-* 迴避 Recovery 允許以下 cancel 
+
+* 迴避成功: 在判定窗口內迴避敵人攻擊
+* 迴避成功 Recovery 允許以下 cancel 
     * 格檔
     * 迴避
     * X/Y
+
+* 格檔失敗: 固定的StartUp, Active, Recovery無法被取消
+* 迴避失敗: 固定的StartUp, Active, Recovery無法被取消
 
 ### 回復
 
