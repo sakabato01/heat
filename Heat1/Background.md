@@ -142,3 +142,13 @@
 - 永久角色解鎖資格與劇情角色使用資格分開處理。
 
 ---
+
+順序	設定目標	預期產出
+1	科技體系與生命形式	TechnologySetting.md
+2	超自然與未知存在	AnomalySetting.md
+3	阿斯特里亞都市構成	CitySetting.md
+4	敵人與武裝力量	EnemyBackground.md
+5	美術世界觀	ArtDirection.md
+6	主角企業及初始角色	CharacterSetting.md
+7	委託與事件	MissionSetting.md
+8	終局路線	EndingSetting.md
