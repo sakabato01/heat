@@ -1,4 +1,1 @@
-industrial, cityscape, 
-Background are large buildings. 
-low brightness background. 
-low chroma background. 
+Full-body standing pose against a simple gray background. 

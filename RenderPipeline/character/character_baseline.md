@@ -1,6 +1,1 @@
-young_female, 
-Fine skin, 
-very_long_hair, black_hair, wispy_bangs, 
-medium_boob, long_legs, black stocking,  
-sailor_dress, black_sailor_collar, black_skirt, short_sleeves, miniskirt,  
-red_nails, black_eyes, smile, standing, 
+A young adult woman with extremely long straight black hair and bangs covering one eye. She wears a white cropped tank top exposing her midriff, black short shorts, a black leather belt and white sneakers. She wears black fingerless gloves and a black leather strap around her right thigh. She holds a katana in her right hand with the blade pointing downward. A black scabbard hangs from her waist. She has a calm and confident expression. 

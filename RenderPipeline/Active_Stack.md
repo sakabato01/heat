@@ -1,5 +1,5 @@
 Character:
-character/character_tengu.md
+character/character_baseline.md
 
 World:
 world/world_baseline.md
